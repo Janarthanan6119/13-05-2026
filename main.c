@@ -70,10 +70,8 @@ H8I0J1K2L3M
 
 int main() {
 
-    char s[1000];
+    char s[50];
     scanf("%s", s);
-
-    /* Already correct */
     if(strchr(s, '0') != NULL) {
         printf("%s", s);
         return 0;
@@ -83,7 +81,6 @@ int main() {
     for(int i=0;i<5;i++)
         printf("%c ",map[i]);
     printf("\n");
-    /* Letter mappings from examples */
     map[';'] = 'A';
     map['Y'] = 'B';
     map['I'] = 'C';
@@ -110,10 +107,6 @@ int main() {
     map['O'] = 'X';
     map['B'] = 'Y';
     map['P'] = 'Z';
-
-    
-
-    /* Number mappings */
     map['*'] = '0';
     map['9'] = '1';
     map['8'] = '2';
@@ -128,12 +121,8 @@ int main() {
     int i;
 //;9Y*I8K7,6J
     for(i = 0; s[i] != '\0'; i++) {
-
-        /* If mapping exists */
         if(map[s[i]] != 0)
             printf("%c", map[s[i]]);
-        // else
-        //     printf("%c", s[i]);
-    }
+            }
     return 0;
 }
